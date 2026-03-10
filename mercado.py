@@ -51,7 +51,7 @@ st.title("📈 Monitor de Mercados en Vivo de KIKO")
 
 # Sidebar
 st.sidebar.header("Configuración")
-default_assets = "2330.TW,ZTS, AMZN,V, MA, CSPX.L, GOOGL,META, MSCI, MSFT, CSU.TO, WKL.AS, DNP.WA, ZEG.L, BTC-USD, GC=F, SI=F"
+default_assets = "2330.TW,ZTS, AMZN,V, MA, CSPX.L, GOOGL,META, MSCI, MSFT, CSU.TO, WKL.AS, DNP.WA, ZEG.L, BTC-USD, GC=F, SI=F, ^VIX"
 assets_input = st.sidebar.text_input("Lista de Tickers:", default_assets)
 assets = assets_input.upper().replace(" ", "").split(",")
 refresh_rate = st.sidebar.slider("Refresco (segundos):", 5, 60, 10)
